@@ -1,0 +1,10 @@
+node_modules/
+.expo/
+dist/
+.env*
+*.log
+*.jks
+*.keystore
+*.p8
+*.p12
+.DS_Store
