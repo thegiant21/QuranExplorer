@@ -1,0 +1,23 @@
+{
+  "expo": {
+    "name": "آيات | Quran Explorer",
+    "icon": "./assets/splash.png",
+    "slug": "quran-explorer",
+    "version": "1.0.0",
+    "userInterfaceStyle": "light",
+    "android": {
+      "package": "com.quranexplorer.ayat"
+    },
+    "plugins": [
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/splash.png",
+          "imageWidth": 180,
+          "resizeMode": "contain",
+          "backgroundColor": "#103F38"
+        }
+      ]
+    ]
+  }
+}
